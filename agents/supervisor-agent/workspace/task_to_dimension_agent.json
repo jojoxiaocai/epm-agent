@@ -1,0 +1,21 @@
+{
+  "task_type": "dimension_change",
+  "request_id": "req-20260228-001",
+  "priority": "high",
+  "change_items": [
+    {
+      "action": "rename",
+      "dimension": "地区",
+      "target_member": "欧洲地区部",
+      "new_name": "欧罗巴地区部",
+      "parent_member": "国际大区",
+      "constraints": ["不改EOX", "不改层级", "不改成员关系"]
+    }
+  ],
+  "requires_manual_confirm": ["delete"],
+  "expected_outputs": [
+    "output/维度交付件_已标注.xlsx",
+    "output/dimension_changes.json"
+  ],
+  "notes": "仅修改维度成员名称，保持所有层级关系和属性不变"
+}
